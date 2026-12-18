@@ -17,9 +17,9 @@ On the LRC computers, APT can be found at `C:\Portables\APT_v3.1.0\APT.jar` (202
 ### **Step 0 - Setup working environment**
 - Download ClusterMatch from the [releases page.](https://github.com/bayfordbury-observatory/ClusterMatch/releases) to a folder (directory) location of your choice, and make note of it.
   - Go to the location and unzip/decompress the folder (right click the zip folder > "Extract All...", you can then delete the .zip folder if you want). Once unzipped, you might find it is nested within two folders of the same name, you can move the files from the second nested folder into the first and delete the second one to remove an extra layer of folders.
-- In the Spyder console, use the `cd` command to change the working location to the location of your ClusterMatch code. <br>E.g. `cd "C:\Users\Sam\Documents\University\First Year\PU\Practical\ClusterMatch-1.1"`
+- In the Spyder console, use the `cd` command to change the working location to the location of your ClusterMatch code. <br>E.g. `cd "C:\Users\Sam\Documents\University\First Year\PU\Practical\ClusterMatch"`
   - You can check your present working directory with the command `pwd`
-- Make a copy of your B and V .fits files that you are using for analysis and put them in the folder with the python programs, e.g. folder named ClusterMatch-1.1.
+- Make a copy of your B and V .fits files that you are using for analysis and put them in the folder with the python programs, e.g. folder named ClusterMatch.
   - This removes the need to point to the files from another path, but you can do this if you prefer.
   - You can list the files in a directory with the command `ls` (this is a lowercase L (`l`), _not_ numeral one (`1`), followed by a lowercase S).
 
